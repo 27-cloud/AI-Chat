@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+# 如果有环境变量需要设置
+[build.environment]
+  NEXT_VERSION = "16.1.6"
